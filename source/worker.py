@@ -2,6 +2,8 @@ import time
 import shutil
 import torch
 
+import utils.transport
+import utils.session
 # global variables
 best_acc1 = 0
 
